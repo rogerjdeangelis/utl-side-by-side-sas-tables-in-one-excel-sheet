@@ -1,0 +1,20 @@
+Student Name  Gender    Age in years  Height in inches  Weight in pounds                      Manufacturer  Model name  Vehicle type  City miles per gallon
+Amir          M                   13              61.2                95                      Acura         A334 4dr    Sedan                            21
+Bethany       F                   14              63.8               105                      Acura         A764 4dr    Sedan                            21
+Carlos        M                   12              58.5                88                      Acura         A804 4dr    Sedan                            22
+Diana         F                   11                53              62.5                      Acura         E162 4dr    Sedan                            20
+Ethan         M                   15                68               130                      Acura         E592 4dr    Sedan                            20
+Fiona         F                   13              60.5                92                      Acura         G643 2dr    Sports                           16
+George        M                   14              65.5               115                      Acura         G839 SUV    SUV                              12
+Hannah        F                   12                57                78                      Acura         K420 4dr    Sedan                            18
+Ivan          M                   11              55.8                72                      Acura         K890 4dr    Sedan                            19
+Julia         F                   15                64               108                      Acura         M471 2dr    Sports                           15
+Kevin         M                   16              70.5               145                      Acura         R248 4dr    Sedan                            25
+Lily          F                   14                62              97.5                      Acura         R678 4dr    Sedan                            24
+Marco         M                   12              59.3                85                      Acura         R718 4dr    Sedan                            25
+Nadia         F                   13              61.8                93                      Acura         S925 SUV    SUV                              17
+Oscar         M                   15              67.2               128                      Acura         T506 4dr    Sedan                            23
+Priya         F                   12              55.5                75                      Acura         T976 4dr    Sedan                            23
+Quinn         M                   13                63               100                      Acura         V321 Wagon  Wagon                            23
+Rosa          F                   11              52.5                58                      Acura         V557 2dr    Sports                           19
+Samuel        M                   14                66               120                      Audi          A962 SUV    SUV                              13

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_side_by_side_report",
+  "source_file": "tl-side-by-side-sas-tables-in-one-excel-sheet.sas",
+  "source_blob_sha": "482ad89a7643841d4f4a80f96dc8f79fd93e347f",
+  "source_commit": "a22cd70627bc357995fc13ecd7bf86677f360068",
+  "notes": "Repo's own technique: build a spacer dataset with two blank-labeled columns, positionally MERGE it between two tables, then PROC REPORT + ODS EXCEL (label sp1/sp2 to hex '00'x) to place both tables side by side in one sheet. Substituted sashelp.cars(obs=19) for the upstream's sashelp.cntainer, which Jenner's sashelp library doesn't ship; dropped the external %utlfkil() file-delete macro (undefined in this repo, ODS EXCEL overwrites on its own); rewrote the hardcoded d:/xls/... path to a relative ./output/ path. MERGE, spacer trick, PROC REPORT, and ODS EXCEL wrapper are unchanged from the original."
+}

@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T23:30:00Z",
+  "_captured_run_id": "r_dee2c068618549b3a732117605bb313d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote space (1 rows, 2 columns).",
+    "NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).",
+    "NOTE: Wrote have (19 rows, 11 columns).",
+    "NOTE: PROC REPORT output 19 observations with 11 variables.",
+    "NOTE: ODS EXCEL: wrote workbook to"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
